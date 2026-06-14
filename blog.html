@@ -1,0 +1,26 @@
+<html>
+    <head>
+        <title>BlogPost</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>BlogPost</h1>
+        <div id="blogPage">
+            <div id="blogs">  
+                <h3 id="view">View all posts</h3>
+                <input type="search" id="search" placeholder="Search for post by title">
+                <div id="posts"></div>
+            </div>
+            <div id="blogModify">
+                <h3>Write for your blog</h3>
+                <input type="text" id="title" placeholder="Enter Title">
+                <textarea rows="10" cols="50" id="writeBlog" placeholder="Enter content for your post"></textarea>
+                <br><br>
+                <button id="addBlog" onclick="addPost()">Add Post</button>
+                <button id="updateBlog" onclick="updatePost()">Update Post</button>
+                <button id="deleteBlog" onclick="deletePost()">Delete Post</button>
+            </div>
+            </div>
+        <script src="blogScript.js"></script>
+    </body>
+</html>
